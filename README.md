@@ -1,6 +1,6 @@
 ## Ahmed Qassem
 
-Software engineering student at Al Yamamah University in Riyadh. I mostly write backend code in Java and Spring Boot.
+Software engineering student. I mostly write backend code in Java and Spring Boot.
 
 I like the boring-but-important parts: making sure bad input gets a clear error instead of a 500, making sure only the right people can see the data, and writing tests so I find the bug before someone else does.
 
